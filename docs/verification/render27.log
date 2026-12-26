@@ -1,0 +1,355 @@
+lean9-run bulk acquired after 0.0s
+verso 6674cf83c82a2c260bf5827d44e58f26568f7cbe
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+illuminate d140dc15f1846fff460118098419154bf6989717
+MD4Lean 31907cc18f48a95384f99cee5582c00fb39e0f67
+subverso f9c40d40521bc71f0c33bff422d085dd86d359bd
+Challenge SHA-256 4754f4f0b7b2574f3a4b84c38c71e51253beccf4a3b781e306a76233ed1d1639
+	Command being timed: "/home/kou/work/lean9/lean9-run bulk python3 -B scripts/verso_setup.py /home/kou/work/lean9/fci-gap/render27 /home/kou/work/lean9/fci-gap/tools/policy-20261226/verso-toolchains.json"
+	User time (seconds): 1.85
+	System time (seconds): 3.85
+	Percent of CPU this job got: 69%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.22
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 42104
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 55784
+	Voluntary context switches: 5341
+	Involuntary context switches: 27
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 15356072
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+lean9-run check acquired after 0.0s
+4754f4f0b7b2574f3a4b84c38c71e51253beccf4a3b781e306a76233ed1d1639  Challenge.lean
+362eb020766593d2a06579f59a5a4e29fe298e35bed60b3e90d68c0de79b7714  /home/kou/work/lean9/fci-gap/render27/lakefile.toml
+67c9eb3838e5ad74d7a970f07f2a1f18a2d1cd16e154d81143ed84b307694259  /home/kou/work/lean9/fci-gap/render27/lake-manifest.json
+6674cf83c82a2c260bf5827d44e58f26568f7cbe
+warning: manifest out of date: git url of dependency 'mathlib' changed; use `lake update mathlib` to update it
+warning: manifest out of date: git revision of dependency 'mathlib' changed; use `lake update mathlib` to update it
+✔ [2/8] Built SubVerso.Compat (1.9s)
+✔ [4/10] Built SubVerso.Highlighting.Highlighted (2.4s)
+✔ [6/14] Built SubVerso.Highlighting.Export (989ms)
+✔ [8/14] Built SubVerso.Highlighting.Messages (422ms)
+✔ [10/20] Built SubVerso.Highlighting.Timings (277ms)
+✔ [12/20] Built SubVerso.Highlighting.Code (7.9s)
+✔ [14/29] Built SubVerso.Highlighting.Anchors.Basic (830ms)
+✔ [16/29] Built SubVerso.Highlighting.String (480ms)
+✔ [17/29] Built SubVerso.Highlighting.Anchors.Check (474ms)
+✔ [20/29] Built SubVerso.Highlighting.Split (611ms)
+✔ [23/31] Built SubVerso.Highlighting.Anchors (360ms)
+✔ [25/39] Built SubVerso.Highlighting (387ms)
+✔ [27/39] Built MD4Lean.Basic (483ms)
+✔ [29/41] Built MD4Lean.Basic:c.o (438ms)
+✔ [30/41] Built SubVerso.Module (536ms)
+✔ [32/41] Built MD4Lean.Basic:dynlib (38ms)
+✔ [33/41] Built MD4Lean.FFI (167ms)
+✔ [35/41] Built MD4Lean.FFI:c.o (75ms)
+✔ [38/43] Built MD4Lean.FFI:dynlib (39ms)
+✔ [39/45] Built MD4Lean (171ms)
+✔ [41/45] Built Verso.BEq (158ms)
+✔ [43/51] Built Verso.CLI (200ms)
+✔ [45/53] Built Verso.Doc.DocName (190ms)
+✔ [47/53] Built Verso.Doc.Name (356ms)
+✔ [49/53] Built Verso.Hover (188ms)
+✔ [51/55] Built Verso.Doc (1.5s)
+✔ [53/57] Built Verso.Parser.Lean (256ms)
+✔ [55/61] Built Verso.Literal (210ms)
+✔ [57/63] Built Verso.Instances.Deriving (294ms)
+✔ [59/63] Built Verso.Instances (359ms)
+✔ [61/94] Built MultiVerso.Method (523ms)
+✔ [63/94] Built MultiVerso.Method:c.o (344ms)
+✔ [64/94] Built MultiVerso.InternalId (229ms)
+✔ [65/94] Built MultiVerso.Path (266ms)
+✔ [66/94] Built MultiVerso.Slug (3.1s)
+✔ [67/94] Built MultiVerso.NameMap (427ms)
+✔ [72/94] Built MultiVerso.Manifest (422ms)
+✔ [74/96] Built MultiVerso.InternalId:c.o (193ms)
+✔ [75/96] Built MultiVerso.Path:c.o (90ms)
+✔ [76/96] Built MultiVerso.Slug:c.o (943ms)
+✔ [77/96] Built MultiVerso.NameMap:c.o (370ms)
+✔ [78/96] Built MultiVerso.Manifest:c.o (551ms)
+✔ [79/96] Built MultiVerso.Link (244ms)
+✔ [81/100] Built Verso.EnvExtension (222ms)
+✔ [83/100] Built MultiVerso.Link:c.o (249ms)
+✔ [84/100] Built MultiVerso (1.2s)
+✔ [86/108] Built Verso.Doc.Elab.ExpanderAttribute (198ms)
+✔ [88/108] Built MultiVerso:c.o (1.9s)
+✔ [89/110] Built Verso.Doc.SourceRange (176ms)
+✔ [90/110] Built MultiVerso:shared (41ms)
+✔ [92/114] Built Verso.Doc.Elab.InlineString (230ms)
+✔ [94/116] Built Verso.Method (216ms)
+✔ [96/118] Built Verso.Doc.Elab.Basic (743ms)
+✔ [98/118] Built Verso.Doc.Helpers (230ms)
+✔ [100/118] Built Verso.SyntaxUtils (986ms)
+✔ [102/120] Built Verso.Code.External.Code (773ms)
+✔ [104/120] Built Verso.Parser (347ms)
+✔ [106/124] Built Verso.Code.External.Env (438ms)
+✔ [108/132] Built Verso.Doc.ArgParse (2.0s)
+✔ [110/132] Built SubVerso.Helper.Netstring (472ms)
+✔ [112/132] Built MD4Lean:c.o (57ms)
+✔ [113/132] Built VersoUtil.Elan (237ms)
+✔ [114/132] Built Verso.Doc.Elab.Monad (2.7s)
+✔ [115/132] Built MD4Lean/md4cEntityObj (37ms)
+✔ [116/132] Built MD4Lean/md4cCoreObj (208ms)
+✔ [117/132] Built MD4Lean/md4cHtmlObj (48ms)
+✔ [120/132] Built MD4Lean/wrapperObj (63ms)
+✔ [121/132] Built MD4Lean:shared (41ms)
+✔ [122/132] Built SubVerso.Helper (539ms)
+✔ [124/132] Built Verso.Doc.Elab.Inline (639ms)
+✔ [125/156] Built Verso.Doc.Elab.ExtensionResolution (733ms)
+✔ [128/156] Built Verso.Doc.Elab.Block (685ms)
+✔ [130/156] Built VersoUtil.Elan:c.o (141ms)
+✔ [131/156] Built VersoUtil.BinFiles.Z85 (1.4s)
+✔ [132/156] Built VersoUtil.InfoTree (232ms)
+✔ [133/156] Built VersoUtil.LzCompress (345ms)
+✔ [137/158] Built VersoUtil.Zip (821ms)
+✔ [139/158] Built Verso.Doc.Elab (1.7s)
+✔ [140/162] Built VersoUtil.BinFiles.Z85:c.o (162ms)
+✔ [141/162] Built VersoUtil.InfoTree:c.o (195ms)
+✔ [142/162] Built VersoUtil.LzCompress:c.o (404ms)
+✔ [144/162] Built VersoUtil.Zip:c.o (621ms)
+✔ [145/162] Built VersoUtil.BinFiles (344ms)
+✔ [147/162] Built SubVerso.Examples.Messages.NormalizeLineNum (472ms)
+✔ [149/166] Built SubVerso.Examples.Messages.NormalizeMetavars (495ms)
+✔ [150/166] Built VersoUtil.BinFiles:c.o (187ms)
+✔ [152/168] Built VersoUtil (196ms)
+✔ [154/168] Built Verso.Doc.Suggestion.Basic (188ms)
+✔ [155/170] Built Verso.ExpectString (257ms)
+✔ [156/170] Built VersoUtil:c.o (58ms)
+✔ [159/172] Built VersoUtil:shared (42ms)
+✔ [160/172] Built Verso.Hint (206ms)
+✔ [162/176] Built Verso.Log (181ms)
+✔ [163/176] Built Verso.Doc.Suggestion (272ms)
+✔ [165/176] Built Verso.SmartSuggestions (178ms)
+✔ [166/176] Built Verso.Code.External.Files (578ms)
+✔ [170/176] Built SubVerso.Examples.Messages (395ms)
+✔ [172/178] Built Verso.Code.External.Config (573ms)
+✔ [174/178] Built Verso.Output.Html.Entities (327ms)
+✔ [175/184] Built Verso.Code.External (3.6s)
+✔ [178/188] Built Verso.Markdown.HeaderMapping (165ms)
+✔ [180/188] Built Verso.Markdown (138ms)
+✔ [182/192] Built Verso.Output.Html.AttributeName (230ms)
+✔ [184/196] Built Verso.Output.Html.Comments (201ms)
+✔ [186/196] Built Verso.Output.Html.Markdown (380ms)
+✔ [188/196] Built Verso.Output.Html.Tags (188ms)
+✔ [190/196] Built Verso.Output.TeX (732ms)
+✔ [192/206] Built Verso.Output.Html (620ms)
+✔ [194/206] Built Verso.Code.Highlighted (1.7s)
+✔ [196/206] Built Verso.BuildLog (357ms)
+✔ [198/206] Built Verso.Code.Highlighted.WebAssets (163ms)
+✔ [200/208] Built Verso.Doc.TeX (786ms)
+✔ [202/216] Built Verso.Code.HighlightedToTex (631ms)
+✔ [204/218] Built Verso.Doc.PointOfInterest (247ms)
+✔ [206/218] Built Verso.Code (391ms)
+✔ [208/220] Built Verso.Doc.Concrete.Environment (445ms)
+✔ [210/222] Built Verso.Doc.Html (635ms)
+✔ [212/222] Built Verso.FS (251ms)
+✔ [213/224] Built Verso.Doc.Lsp (1.9s)
+✔ [216/226] Built Verso.Linters (529ms)
+✔ [218/226] Built Verso.Output (213ms)
+✔ [219/228] Built Verso.Doc.Concrete.InlineString (727ms)
+✔ [222/230] Built Verso.Output.Html.CssVars (165ms)
+✔ [224/230] Built Verso.Output.Html.ElasticLunr (187ms)
+✔ [225/299] Built Verso.Doc.Concrete (1.3s)
+✔ [228/299] Built Verso.Output.Html.KaTeX (305ms)
+✔ [229/299] Built Verso.BEq:c.o (69ms)
+✔ [230/299] Built Verso.CLI:c.o (73ms)
+✔ [231/299] Built Verso.Doc.DocName:c.o (50ms)
+✔ [232/299] Built Verso.Doc.Name:c.o (113ms)
+✔ [233/299] Built Verso.Doc:c.o (1.4s)
+✔ [234/299] Built Verso.Hover:c.o (75ms)
+✔ [235/299] Built Verso.Parser.Lean:c.o (93ms)
+✔ [236/299] Built Verso.Literal:c.o (61ms)
+✔ [237/299] Built Verso.Instances.Deriving:c.o (205ms)
+✔ [238/299] Built Verso.Instances:c.o (355ms)
+✔ [239/299] Built Verso.Method:c.o (50ms)
+✔ [240/299] Built Verso.SyntaxUtils:c.o (880ms)
+✔ [241/299] Built Verso.Parser:c.o (119ms)
+✔ [242/299] Built Verso.Doc.ArgParse:c.o (1.8s)
+✔ [243/299] Built Verso.EnvExtension:c.o (127ms)
+✔ [244/299] Built Verso.Doc.Elab.ExpanderAttribute:c.o (83ms)
+✔ [245/299] Built Verso.Doc.Elab.InlineString:c.o (76ms)
+✔ [246/299] Built Verso.Doc.SourceRange:c.o (74ms)
+✔ [247/299] Built Verso.Doc.Elab.Basic:c.o (441ms)
+✔ [248/299] Built Verso.Doc.Elab.Monad:c.o (4.6s)
+✔ [249/299] Built Verso.Doc.Elab.ExtensionResolution:c.o (988ms)
+✔ [250/299] Built Verso.Doc.Elab.Inline:c.o (740ms)
+✔ [251/299] Built Verso.Doc.Elab.Block:c.o (825ms)
+✔ [252/299] Built Verso.Doc.Elab:c.o (2.3s)
+✔ [253/299] Built Verso.Doc.Helpers:c.o (75ms)
+✔ [254/299] Built Verso.Code.External.Code:c.o (409ms)
+✔ [255/299] Built Verso.Code.External.Env:c.o (60ms)
+✔ [256/299] Built Verso.Code.External.Files:c.o (382ms)
+✔ [257/299] Built Verso.Code.External.Config:c.o (208ms)
+✔ [258/299] Built Verso.ExpectString:c.o (95ms)
+✔ [259/299] Built Verso.Doc.Suggestion.Basic:c.o (53ms)
+✔ [260/299] Built Verso.Doc.Suggestion:c.o (97ms)
+✔ [261/299] Built Verso.Hint:c.o (54ms)
+✔ [262/299] Built Verso.Log:c.o (59ms)
+✔ [263/299] Built Verso.SmartSuggestions:c.o (119ms)
+✔ [264/299] Built Verso.Code.External:c.o (6.1s)
+✔ [265/299] Built Verso.Output.Html.Entities:c.o (284ms)
+✔ [266/299] Built Verso.Markdown.HeaderMapping:c.o (59ms)
+✔ [267/299] Built Verso.Markdown:c.o (49ms)
+✔ [268/299] Built Verso.Output.Html.Markdown:c.o (301ms)
+✔ [269/299] Built Verso.Output.Html.AttributeName:c.o (114ms)
+✔ [270/299] Built Verso.Output.Html.Comments:c.o (70ms)
+✔ [271/299] Built Verso.Output.Html.Tags:c.o (71ms)
+✔ [272/299] Built Verso.Output.Html:c.o (469ms)
+✔ [273/299] Built Verso.Output.TeX:c.o (437ms)
+✔ [274/299] Built Verso.Code.Highlighted:c.o (1.7s)
+✔ [275/299] Built Verso.BuildLog:c.o (243ms)
+✔ [276/299] Built Verso.Doc.TeX:c.o (483ms)
+✔ [277/299] Built Verso.Code.HighlightedToTex:c.o (240ms)
+✔ [278/299] Built Verso.Code.Highlighted.WebAssets:c.o (53ms)
+✔ [279/299] Built Verso.Code:c.o (51ms)
+✔ [280/299] Built Verso.Doc.PointOfInterest:c.o (60ms)
+✔ [281/299] Built Verso.Doc.Concrete.Environment:c.o (66ms)
+✔ [282/299] Built Verso.Doc.Lsp:c.o (2.6s)
+✔ [283/299] Built Verso.Doc.Concrete.InlineString:c.o (300ms)
+✔ [284/299] Built Verso.Doc.Html:c.o (355ms)
+✔ [285/299] Built Verso.FS:c.o (104ms)
+✔ [286/299] Built Verso.Linters:c.o (575ms)
+✔ [287/299] Built Verso.Output:c.o (53ms)
+✔ [288/299] Built Verso.Output.Html.CssVars:c.o (52ms)
+✔ [289/299] Built Verso.Output.Html.ElasticLunr:c.o (50ms)
+✔ [291/299] Built Verso.Doc.Concrete:c.o (1.5s)
+✔ [292/299] Built Verso.WithoutAsync (378ms)
+✔ [294/299] Built Verso.Output.Html.KaTeX:c.o (185ms)
+✔ [295/336] Built Verso.WithoutAsync:c.o (57ms)
+✔ [296/336] Built Verso (423ms)
+✔ [297/336] Built SubVerso.Compat:c.o (1.3s)
+✔ [298/336] Built SubVerso.Examples.Messages.NormalizeLineNum:c.o (203ms)
+✔ [299/336] Built SubVerso.Examples.Messages.NormalizeMetavars:c.o (225ms)
+✔ [300/336] Built SubVerso.Examples.Messages:c.o (99ms)
+✔ [301/336] Built SubVerso.Highlighting.Highlighted:c.o (4.1s)
+✔ [302/336] Built SubVerso.Highlighting.Export:c.o (1.5s)
+✔ [303/336] Built SubVerso.Highlighting.Messages:c.o (61ms)
+✔ [304/336] Built SubVerso.Highlighting.Timings:c.o (250ms)
+✔ [305/336] Built SubVerso.Highlighting.Code:c.o (13s)
+✔ [306/336] Built SubVerso.Highlighting.Anchors.Basic:c.o (1.2s)
+✔ [307/336] Built SubVerso.Highlighting.Anchors.Check:c.o (215ms)
+✔ [308/336] Built SubVerso.Highlighting.Anchors:c.o (49ms)
+✔ [309/336] Built SubVerso.Highlighting.String:c.o (149ms)
+✔ [310/336] Built SubVerso.Highlighting.Split:c.o (554ms)
+✔ [311/336] Built SubVerso.Highlighting:c.o (52ms)
+✔ [312/336] Built SubVerso.Helper.Netstring:c.o (111ms)
+✔ [313/336] Built SubVerso.Helper:c.o (208ms)
+✔ [315/338] Built SubVerso.Module:c.o (215ms)
+✔ [316/338] Built SubVerso.Examples.Options (369ms)
+✔ [317/338] Built SubVerso.Module.Normalize (447ms)
+✔ [318/340] Built Verso:c.o (69ms)
+✔ [321/340] Built VersoLiterate.Config (529ms)
+✔ [322/342] Built SubVerso.Examples.Options:c.o (68ms)
+✔ [323/342] Built SubVerso.Module.Normalize:c.o (180ms)
+✔ [325/342] Built SubVerso.Signature (626ms)
+✔ [326/342] Built SubVerso.Examples (149ms)
+✔ [329/342] Built SubVerso.Examples:c.o (51ms)
+✔ [330/342] Built SubVerso.Signature:c.o (601ms)
+✔ [331/369] Built SubVerso (361ms)
+✔ [333/369] Built SubVerso:c.o (52ms)
+✔ [335/369] Built SubVerso:shared (54ms)
+✔ [336/369] Built VersoSearch.PorterStemmer (449ms)
+✔ [337/369] Built VersoLiterate.Config:c.o (973ms)
+✔ [338/369] Built Verso:shared (76ms)
+✔ [341/369] Built VersoSearch.PorterStemmer:c.o (296ms)
+✔ [342/369] Built VersoSearch.DomainSearch (559ms)
+✔ [343/369] Built VersoLiterate.Basic (1.0s)
+✔ [346/369] Built VersoSearch.DomainSearch:c.o (578ms)
+✔ [347/369] Built VersoLiterate.Basic:c.o (1.3s)
+✔ [348/369] Built VersoSearch (1.5s)
+✔ [349/369] Built VersoLiterate.Exported (1.5s)
+✔ [352/369] Built VersoSearch:c.o (1.0s)
+✔ [353/369] Built VersoSearch:shared (44ms)
+✔ [354/369] Built VersoLiterate.Exported:c.o (2.5s)
+✔ [355/369] Built VersoLiterate.Module (552ms)
+✔ [357/369] Built VersoLiterate.Search (441ms)
+✔ [359/370] Built VersoLiterate.Module:c.o (150ms)
+✔ [360/370] Built VersoLiterate.Search:c.o (60ms)
+✔ [361/370] Built VersoLiterate (416ms)
+✔ [363/370] Built VersoLiterate:c.o (53ms)
+✔ [365/370] Built VersoLiterate:shared (42ms)
+✔ [366/376] Built VersoLiterateMain (1.0s)
+✔ [368/376] Built VersoLiterateMain:c.o (2.4s)
+✔ [369/645] Built «verso-literate»:exe (679ms)
+⚠ [6324/6326] Built Challenge (14s)
+warning: Challenge.lean:145:8: declaration uses `sorry`
+warning: Challenge.lean:275:8: declaration uses `sorry`
+warning: Challenge.lean:284:8: declaration uses `sorry`
+warning: Challenge.lean:363:8: declaration uses `sorry`
+warning: Challenge.lean:370:8: declaration uses `sorry`
+warning: Challenge.lean:436:8: declaration uses `sorry`
+warning: Challenge.lean:447:8: declaration uses `sorry`
+warning: Challenge.lean:458:8: declaration uses `sorry`
+warning: Challenge.lean:468:8: declaration uses `sorry`
+warning: Challenge.lean:518:8: declaration uses `sorry`
+warning: Challenge.lean:525:8: declaration uses `sorry`
+warning: Challenge.lean:534:8: declaration uses `sorry`
+warning: Challenge.lean:549:8: declaration uses `sorry`
+warning: Challenge.lean:590:8: declaration uses `sorry`
+warning: Challenge.lean:610:8: declaration uses `sorry`
+warning: Challenge.lean:626:8: declaration uses `sorry`
+warning: Challenge.lean:671:8: declaration uses `sorry`
+warning: Challenge.lean:679:8: declaration uses `sorry`
+warning: Challenge.lean:715:8: declaration uses `sorry`
+warning: Challenge.lean:732:8: declaration uses `sorry`
+warning: Challenge.lean:760:8: declaration uses `sorry`
+warning: Challenge.lean:844:8: declaration uses `sorry`
+warning: Challenge.lean:852:8: declaration uses `sorry`
+warning: Challenge.lean:925:8: declaration uses `sorry`
+warning: Challenge.lean:932:8: declaration uses `sorry`
+warning: Challenge.lean:947:8: declaration uses `sorry`
+warning: Challenge.lean:975:8: declaration uses `sorry`
+✔ [6325/6326] Built PalomarChallengeRender/Challenge:literate (17s)
+Build completed successfully (6326 jobs).
+warning: manifest out of date: git url of dependency 'mathlib' changed; use `lake update mathlib` to update it
+warning: manifest out of date: git revision of dependency 'mathlib' changed; use `lake update mathlib` to update it
+✔ [365/372] Built VersoLiterateCode (2.1s)
+✔ [367/372] Built VersoLiterateCode:c.o (2.8s)
+✔ [368/372] Built VersoLiterateCode:shared (37ms)
+✔ [369/372] Built VersoHtmlMain (936ms)
+✔ [371/372] Built VersoHtmlMain:c.o (1.5s)
+✔ [372/372] Built «verso-html»:exe (682ms)
+33391 search/index.html
+3283642 Challenge/index.html
+all 27 qualified theorem anchors and displayed names found in rendered HTML
+	Command being timed: "/home/kou/work/lean9/lean9-run check bash scripts/render.sh /home/kou/work/lean9/fci-gap/render27"
+	User time (seconds): 0.36
+	System time (seconds): 0.04
+	Percent of CPU this job got: 0%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:28.76
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 86636
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 15105
+	Voluntary context switches: 54
+	Involuntary context switches: 8
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

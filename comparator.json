@@ -1,0 +1,38 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "FCI.Cert.contact_certificate",
+    "FCI.Box.finite_spectrum",
+    "FCI.Box.exact_spectrum",
+    "FCI.Box.parent_chern",
+    "FCI.Box.parent_hall",
+    "FCI.Box.local_tail",
+    "FCI.Box.finite_range",
+    "FCI.Box.truncated_hall",
+    "FCI.Box.finite_hall",
+    "FCI.Box.uniform_sampling",
+    "FCI.Box.uniform_parent_hall",
+    "FCI.Box.logarithmic_hall",
+    "FCI.Box.parent_indistinguishable",
+    "FCI.Box.fixed_gap",
+    "FCI.Box.fixed_hall",
+    "FCI.Box.exponential_hall",
+    "FCI.Box.local_threading",
+    "FCI.Box.pointwise_hall",
+    "FCI.Box.charge_response",
+    "FCI.Box.coherent_hall",
+    "FCI.Box.square_samples",
+    "FCI.Bose.parent_hall",
+    "FCI.Bose.uniform_parent_hall",
+    "FCI.Bose.Spin.Response.local_threading",
+    "FCI.Bose.Spin.Response.charge_response",
+    "FCI.Bose.Spin.Response.coherent_hall",
+    "FCI.Bose.Spin.Response.square_samples"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

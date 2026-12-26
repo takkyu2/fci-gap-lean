@@ -1,0 +1,181 @@
+#!/usr/bin/env python3
+"""Generate untrusted integer Gram certificates, with no solver dependency.
+
+We use integer row annihilators, a positive penalty, and a rounded rational
+LDL factor of a strictly shifted matrix. Lean checks the annihilators on
+every Slater row and the residual for strict diagonal dominance.
+"""
+import argparse
+from fractions import Fraction as Q
+from functools import cache
+from itertools import combinations
+from math import comb, factorial as fac, gcd, isqrt, lcm
+from generate import load, emit
+
+
+def binom(n,k):
+    return comb(n,k) if 0 <= k <= n else 0
+
+
+@cache
+def diff(a,b,p):
+    return sum((-1)**(a-k)*comb(a,k)*binom(b,p-k) for k in range(min(a,p)+1))
+
+
+@cache
+def K(d,T,h,p,j):
+    r = 2*h+1
+    if T < p+r:
+        return 0
+    return diff(d-r,T-d,p)*diff(r,T-r-p,j)
+
+
+def contact(d):
+    for a,b,c in combinations(range(d+2),3):
+        e = d+1-a-b-c
+        if not c < e:
+            continue
+        v = [0]*((d+1)//2)
+        modes = (a,b,c,e)
+        for i,k in combinations(range(4),2):
+            p = modes[i]+modes[k]-1
+            j = min(x for x in modes if x not in (modes[i], modes[k]))
+            x = binom(p,modes[i]-1) - binom(p,modes[i])
+            for h in range(len(v)):
+                v[h] += (-1)**(i+k-1)*x*K(d,d,h,p,j)
+        yield v
+
+
+def dependencies(n, slater):
+    piv = {}
+    for v in slater:
+        v = list(map(Q,v))
+        for i in sorted(piv):
+            if v[i]:
+                v = [x-v[i]*y for x,y in zip(v,piv[i])]
+        if any(v):
+            k = next(i for i,x in enumerate(v) if x)
+            piv[k] = [x/v[k] for x in v]
+    out = []
+    for j in range(n):
+        if j in piv:
+            continue
+        v = [Q(i==j) for i in range(n)]
+        for k in reversed(sorted(piv)):
+            v[k] = -sum(a*b for a,b in zip(piv[k],v))
+        m = lcm(*(x.denominator for x in v))
+        r = [int(m*x) for x in v]
+        out.append([x//gcd(*r) for x in r])
+    return out
+
+
+def bilinear(d,rows):
+    n = (d+1)//2
+    u = [2**(2*h+1)*comb(d,2*h+1) for h in range(n)]
+    base = 4**26 * fac(26) * 10**20
+    M = [[0]*n for _ in range(n)]
+    for h in range(n):
+        M[h][h] = (198001 if h==0 else 1)* (base//100000) * fac(d)*u[h]
+    for t,_,blocks in rows:
+        def vector(T,i,entries):
+            return [u[h]*sum(x*K(d,T,h,p,t+i-p) for p,x in entries) for h in range(n)]
+        for i,bi in blocks:
+            for k,bk in blocks:
+                T = t+i+k
+                if T < d:
+                    continue
+                scale = 2**(1+t+2*(26-T))*fac(t)*(fac(26)//fac(T-d))
+                a,b = vector(T,i,bi), vector(T,k,bk)
+                for h,x in enumerate(a):
+                    if not x:
+                        continue
+                    for g,y in enumerate(b):
+                        M[h][g] += scale*x*y
+    if list(map(tuple,M)) != list(zip(*M)):
+        raise ValueError('asymmetric integer matrix')
+    return M
+
+
+def shifted_ldl(M):
+    n = len(M)
+    shift = 16*n*n*(1+isqrt(max(abs(x) for row in M for x in row)))
+    M = [[Q(x-(shift if i==j else 0)) for j,x in enumerate(row)]
+         for i,row in enumerate(M)]
+    gram = []
+    for k in range(n):
+        p = M[k][k]
+        if p <= 0:
+            return None
+        def trunc(x):
+            z = x*x/p
+            return (1 if x >= 0 else -1)*isqrt(z.numerator//z.denominator)
+        gram.append([0]*k+[trunc(x) for x in M[k][k:]])
+        for i in range(k+1,n):
+            for j in range(k+1,n):
+                M[i][j] -= M[i][k]*M[k][j]/p
+    return gram
+
+
+def make(d,rows):
+    M = bilinear(d,rows)
+    n = len(M)
+    slater = list(contact(d))
+    ker = dependencies(n,slater)
+    for v in ker:
+        if any(sum(a*b for a,b in zip(v,w)) for w in slater):
+            raise ValueError('row-space error')
+    def gram(A,h,g):
+        return sum(v[h]*v[g] for v in A)
+    norm = max(abs(x) for r in M for x in r)
+    for scale in [0]+[norm * 10**k for k in range(0,21,2)]:
+        A = [[M[h][g]+scale*gram(ker,h,g) for g in range(n)] for h in range(n)]
+        L = shifted_ldl(A)
+        if L is None:
+            continue
+        R = [[A[h][g]-gram(L,h,g) for g in range(n)] for h in range(n)]
+        minimum = min(R[i][i]-sum(abs(x) for j,x in enumerate(r) if i!=j)
+                      for i,r in enumerate(R))
+        if minimum > 0:
+            print(f'D={d:2d} dim={n:2d} Slater={len(slater):3d} rank={n-len(ker):2d}'
+                  f' penaltyBits={scale.bit_length()} slackBits={minimum.bit_length()}',flush=True)
+            return scale,ker if scale else [],L
+    raise ValueError(f'no integer certificate for D={d}')
+
+
+def source(d,rows):
+    scale,N,L = make(d,rows)
+    def fmt(M):
+        return '[\n    '+',\n    '.join(map(str,M))+']' if M else '[]'
+    # Serialize the high-memory kernel reductions even on a wide Lake builder.
+    predecessor = 'Four' if d == 1 else 'D' + str(d - 1)
+    return f"""module
+
+public import FCI.Cert.{predecessor}
+
+/- Generated by scripts/four.py. Only integer witnesses are supplied. -/
+
+@[expose] public section
+namespace FCI.Cert
+
+def witness{d} : Witness := ⟨{scale},
+  {fmt(N)},
+  {fmt(L)}⟩
+
+set_option maxRecDepth 16384 in
+set_option maxHeartbeats 12000000 in
+theorem checked{d} : checked {d} witness{d} = true := by decide +kernel
+
+end FCI.Cert
+"""
+
+
+if __name__ == '__main__':
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--check',action='store_true')
+    ap.add_argument('degrees',nargs='*',type=int)
+    args = ap.parse_args()
+    rows = load()
+    for d in (args.degrees or range(1,27)):
+        if not 1<=d<=26:
+            raise ValueError("degree")
+        emit('D'+str(d)+'.lean',source(d,rows),args.check)

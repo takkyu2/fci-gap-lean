@@ -1,0 +1,176 @@
+Input 1651b2813aea1df659b491f349d5bf7c9a200aa9:formalizations/fci_gap from git archive
+4754f4f0b7b2574f3a4b84c38c71e51253beccf4a3b781e306a76233ed1d1639  Challenge.lean
+15cf427947fb29fb039bdb912a70ee61dc35a97301e7fbdc5d305e048f5aec11  Solution.lean
+46c5bb5dd3a0fd9f6144fe65065ae6c91040b275d8b19a7185b0649cfde3bbc5  comparator.json
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       581G  380G  201G  66% /
+               total        used        free      shared  buff/cache   available
+Mem:           247Gi        39Gi       9.3Gi       1.2Mi       201Gi       208Gi
+Swap:             0B          0B          0B
+COMMAND         %CPU   RSS
+lean             100 5772880
+python          99.9 11631760
+python          99.9 11855500
+python          99.9 11131404
+clang           95.4 77140
+lake            18.6 952052
+kworker/u129:1-  0.1     0
+guest_telemetry  0.1 26140
+kworker/u129:4-  0.0     0
+python3          0.0 12656
+kworker/u129:0-  0.0     0
+lean9-run bulk acquired after 0.0s
+Challenge 991 lines, 58477 bytes
+regular source payload 6391574 bytes, 1522 Lean files, longest (991, 'Challenge.lean')
+all paths+hashes c55ee8cf8a55caa11ea73a863be84c553646f9b3043e9403dc6e8576cc88163d
+proof inputs 128c3486d606c8da010adf7a0d7b32b0cefe62164c2c5f969c95b4ab1830693a
+27 targets, metadata, license, source locations and contact input OK
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+Local static audit complete
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Fetching 100 roots with dependencies
+info: mathlib: materializing new dependency
+info: mathlib: fetching revision 'fc4f59e577feb1a4956671bc04ac18aaaf8cd842' from https://github.com/leanprover-community/mathlib4
+info: mathlib: checking out revision 'fc4f59e577feb1a4956671bc04ac18aaaf8cd842'
+info: plausible: materializing new dependency
+info: plausible: fetching revision '054b228ce0ac61d767c6e71ba73a24728f191b72' from https://github.com/leanprover-community/plausible
+info: plausible: checking out revision '054b228ce0ac61d767c6e71ba73a24728f191b72'
+info: LeanSearchClient: materializing new dependency
+info: LeanSearchClient: fetching revision '4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9' from https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision '4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9'
+info: importGraph: materializing new dependency
+info: importGraph: fetching revision '8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0' from https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision '8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0'
+info: proofwidgets: materializing new dependency
+info: proofwidgets: fetching revision '2f0f3520daeac2d9310ff25b7a877a0e5cdaa203' from https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision '2f0f3520daeac2d9310ff25b7a877a0e5cdaa203'
+info: aesop: materializing new dependency
+info: aesop: fetching revision '66ff77cf0c4c898799e4b94d14db55f7a02d0c5a' from https://github.com/leanprover-community/aesop
+info: aesop: checking out revision '66ff77cf0c4c898799e4b94d14db55f7a02d0c5a'
+info: Qq: materializing new dependency
+info: Qq: fetching revision 'ff055a2fcc835935e0ae607339b455a5f5896b4b' from https://github.com/leanprover-community/quote4
+info: Qq: checking out revision 'ff055a2fcc835935e0ae607339b455a5f5896b4b'
+info: batteries: materializing new dependency
+info: batteries: fetching revision 'b4b25a3886a16daacaf6615c2eea7170a6e8f458' from https://github.com/leanprover-community/batteries
+info: batteries: checking out revision 'b4b25a3886a16daacaf6615c2eea7170a6e8f458'
+info: Cli: materializing new dependency
+info: Cli: fetching revision '50810f72af7618bee62fe9800dc26e806c188703' from https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision '50810f72af7618bee62fe9800dc26e806c188703'
+✔ [2/8] Built Cache.Cli (193ms)
+✔ [5/14] Built Cache.Lean (213ms)
+✔ [8/22] Built Batteries.Tactic.OpenPrivate (501ms)
+✔ [10/22] Built Cache.IO (738ms)
+✔ [12/22] Built Cache.Env (187ms)
+✔ [14/22] Built Cache.Hashing (358ms)
+✔ [16/28] Built Cache.Infra (195ms)
+✔ [18/36] Built Cache.Location (230ms)
+✔ [21/62] Built Cache.Requests (1.1s)
+✔ [23/62] Built Cache.Marker (219ms)
+✔ [24/62] Built Cache.Cli:c.o (85ms)
+✔ [25/62] Built Cache.Lean:c.o (115ms)
+✔ [26/62] Built Batteries.Tactic.OpenPrivate:c.o (669ms)
+✔ [27/62] Built Cache.IO:c.o (1.0s)
+✔ [28/62] Built Cache.Hashing:c.o (358ms)
+✔ [29/62] Built Cache.Env:c.o (102ms)
+✔ [30/62] Built Cache.Infra:c.o (103ms)
+✔ [31/62] Built Cache.Location:c.o (163ms)
+✔ [33/62] Built Cache.Requests:c.o (1.9s)
+✔ [34/62] Built Cache.Marker:c.o (91ms)
+✔ [35/62] Built Cache.Query (294ms)
+✔ [36/62] Built Cache.Upload.Curl (231ms)
+✔ [38/62] Built Cache.Upload.Rclone (247ms)
+✔ [41/62] Built Cache.Query:c.o (176ms)
+✔ [42/62] Built Cache.Upload.Curl:c.o (127ms)
+✔ [43/62] Built Cache.Upload.Rclone:c.o (152ms)
+✔ [44/62] Built Cache.Warning (302ms)
+✔ [45/62] Built Cache.Upload.Azure (205ms)
+✔ [47/62] Built Cache.Upload.S3 (267ms)
+✔ [50/62] Built Cache.Warning:c.o (187ms)
+✔ [51/62] Built Cache.Upload.Azure:c.o (76ms)
+✔ [52/62] Built Cache.Upload.S3:c.o (182ms)
+✔ [53/62] Built Cache.Upload.Defs (251ms)
+✔ [55/62] Built Cache.Upload.Defs:c.o (106ms)
+✔ [56/62] Built Cache.Upload (199ms)
+✔ [58/62] Built Cache.Upload:c.o (72ms)
+✔ [59/62] Built Cache.Main (520ms)
+✔ [61/62] Built Cache.Main:c.o (625ms)
+✔ [62/62] Built cache:exe (436ms)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Attempting to download 3363 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+Downloaded: 1 file(s) [attempted 1/3363 = 0%, 76 KB/s]Downloaded: 96 file(s) [attempted 96/3363 = 2%, 356 KB/s]Downloaded: 238 file(s) [attempted 238/3363 = 7%, 204 KB/s]Downloaded: 366 file(s) [attempted 366/3363 = 10%, 1052 KB/s]Downloaded: 474 file(s) [attempted 474/3363 = 14%, 537 KB/s]Downloaded: 550 file(s) [attempted 550/3363 = 16%, 62 KB/s]Downloaded: 709 file(s) [attempted 709/3363 = 21%, 1332 KB/s]Downloaded: 850 file(s) [attempted 850/3363 = 25%, 251 KB/s]Downloaded: 1005 file(s) [attempted 1005/3363 = 29%, 1546 KB/s]Downloaded: 1156 file(s) [attempted 1156/3363 = 34%, 3328 KB/s]Downloaded: 1291 file(s) [attempted 1291/3363 = 38%, 736 KB/s]Downloaded: 1429 file(s) [attempted 1429/3363 = 42%, 590 KB/s]Downloaded: 1570 file(s) [attempted 1570/3363 = 46%, 740 KB/s]Downloaded: 1718 file(s) [attempted 1718/3363 = 51%, 1796 KB/s]Downloaded: 1833 file(s) [attempted 1833/3363 = 54%, 115 KB/s]Downloaded: 1906 file(s) [attempted 1906/3363 = 56%, 509 KB/s]Downloaded: 2051 file(s) [attempted 2051/3363 = 60%, 1506 KB/s]Downloaded: 2192 file(s) [attempted 2192/3363 = 65%, 1993 KB/s]Downloaded: 2325 file(s) [attempted 2325/3363 = 69%, 1089 KB/s]Downloaded: 2468 file(s) [attempted 2468/3363 = 73%, 832 KB/s]Downloaded: 2602 file(s) [attempted 2602/3363 = 77%, 2761 KB/s]Downloaded: 2752 file(s) [attempted 2752/3363 = 81%, 493 KB/s]Downloaded: 2897 file(s) [attempted 2897/3363 = 86%, 2750 KB/s]Downloaded: 3039 file(s) [attempted 3039/3363 = 90%, 508 KB/s]Downloaded: 3181 file(s) [attempted 3181/3363 = 94%, 1104 KB/s]Downloaded: 3266 file(s) [attempted 3266/3363 = 97%, 197 KB/s]Downloaded: 3363 file(s) [attempted 3363/3363 = 100%, 197 KB/s]
+Still decompressing downloaded files...
+Decompressed 3363 file(s)
+Already decompressed 3363 file(s)
+	Command being timed: "lake exe cache get Mathlib.Algebra.Algebra.Operations Mathlib.Algebra.BigOperators.Group.Finset.Piecewise Mathlib.Algebra.BigOperators.Ring.Finset Mathlib.Algebra.CharZero.Infinite Mathlib.Algebra.Module.LinearMap.Basic Mathlib.Algebra.Module.Pi Mathlib.Algebra.Module.Projective Mathlib.Algebra.Order.Archimedean.Basic Mathlib.Algebra.Order.Archimedean.Real.Basic Mathlib.Algebra.Order.BigOperators.Group.Finset Mathlib.Algebra.Polynomial.Coeff Mathlib.Algebra.Polynomial.Degree.Operations Mathlib.Algebra.Polynomial.Roots Mathlib.Algebra.Ring.Fin Mathlib.Analysis.Calculus.BumpFunction.InnerProduct Mathlib.Analysis.Calculus.ContDiff.Defs Mathlib.Analysis.Calculus.ContDiff.WithLp Mathlib.Analysis.Calculus.Deriv.Basic Mathlib.Analysis.Calculus.Deriv.MeanValue Mathlib.Analysis.Calculus.Deriv.Prod Mathlib.Analysis.Calculus.Deriv.Star Mathlib.Analysis.Calculus.FDeriv.Symmetric Mathlib.Analysis.Calculus.FDeriv.WithLp Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas Mathlib.Analysis.Calculus.LocalExtr.Basic Mathlib.Analysis.Calculus.MeanValue Mathlib.Analysis.Calculus.ParametricIntervalIntegral Mathlib.Analysis.Calculus.SmoothSeries Mathlib.Analysis.Complex.CauchyIntegral Mathlib.Analysis.Complex.ExponentialBounds Mathlib.Analysis.Complex.JensenFormula Mathlib.Analysis.Complex.Liouville Mathlib.Analysis.Complex.LocallyUniformLimit Mathlib.Analysis.Complex.MeanValue Mathlib.Analysis.Complex.Polynomial.Basic Mathlib.Analysis.Complex.TaylorSeries Mathlib.Analysis.Convex.Caratheodory Mathlib.Analysis.Convex.Integral Mathlib.Analysis.Distribution.SchwartzSpace.Fourier Mathlib.Analysis.InnerProductSpace.Adjoint Mathlib.Analysis.InnerProductSpace.Calculus Mathlib.Analysis.InnerProductSpace.PiL2 Mathlib.Analysis.InnerProductSpace.Spectrum Mathlib.Analysis.Matrix.PosDef Mathlib.Analysis.Normed.Module.FiniteDimension Mathlib.Analysis.Normed.Ring.InfiniteSum Mathlib.Analysis.ODE.Gronwall Mathlib.Analysis.PSeries Mathlib.Analysis.Real.Pi.Bounds Mathlib.Analysis.SpecialFunctions.Complex.Log Mathlib.Analysis.SpecialFunctions.Exp Mathlib.Analysis.SpecialFunctions.Exponential Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform Mathlib.Analysis.SpecialFunctions.ImproperIntegrals Mathlib.Analysis.SpecialFunctions.Log.Basic Mathlib.Analysis.SpecialFunctions.PolarCoord Mathlib.Analysis.SpecialFunctions.Trigonometric.Bounds Mathlib.Analysis.SpecificLimits.Basic Mathlib.Analysis.SpecificLimits.Normed Mathlib.Basic.Real.Basic Mathlib.Data.Int.Interval Mathlib.Data.Nat.Choose.Basic Mathlib.Data.Nat.Choose.Cast Mathlib.Data.Nat.Choose.Sum Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional Mathlib.LinearAlgebra.Basis.VectorSpace Mathlib.LinearAlgebra.Complex.FiniteDimensional Mathlib.LinearAlgebra.Eigenspace.Triangularizable Mathlib.LinearAlgebra.Matrix.Determinant.Basic Mathlib.LinearAlgebra.Matrix.Hermitian Mathlib.LinearAlgebra.Matrix.Rank Mathlib.LinearAlgebra.Quotient.Basic Mathlib.LinearAlgebra.Span.Basic Mathlib.LinearAlgebra.Trace Mathlib.LinearAlgebra.Vandermonde Mathlib.Logic.Equiv.Fintype Mathlib.MeasureTheory.Function.L2Space Mathlib.MeasureTheory.Function.LpSpace.ContinuousFunctions Mathlib.MeasureTheory.Group.FundamentalDomain Mathlib.MeasureTheory.Integral.DominatedConvergence Mathlib.MeasureTheory.Integral.Gamma Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus Mathlib.MeasureTheory.Integral.Prod Mathlib.MeasureTheory.Measure.Lebesgue.Complex Mathlib.MeasureTheory.Measure.Lebesgue.VolumeOfBalls Mathlib.NumberTheory.ModularForms.JacobiTheta.OneVariable Mathlib.Order.Interval.Finset.Nat Mathlib.RingTheory.Adjoin.Basic Mathlib.Tactic.Abel Mathlib.Tactic.FieldSimp Mathlib.Tactic.FinCases Mathlib.Tactic.IntervalCases Mathlib.Tactic.Linarith Mathlib.Tactic.LinearCombination Mathlib.Tactic.NoncommRing Mathlib.Tactic.Positivity Mathlib.Tactic.Ring Mathlib.Topology.Algebra.InfiniteSum.NatInt Mathlib.Topology.Algebra.Module.Cardinality Mathlib.Topology.Instances.Matrix"
+	User time (seconds): 34.21
+	System time (seconds): 10.52
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:44.37
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1003640
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 466
+	Minor (reclaiming a frame) page faults: 2437487
+	Voluntary context switches: 230553
+	Involuntary context switches: 244
+	Swaps: 0
+	File system inputs: 2008
+	File system outputs: 7062336
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+lake-manifest.json: OK
+Challenge 991 lines, 58477 bytes
+regular source payload 6391574 bytes, 1522 Lean files, longest (991, 'Challenge.lean')
+all paths+hashes c55ee8cf8a55caa11ea73a863be84c553646f9b3043e9403dc6e8576cc88163d
+proof inputs 128c3486d606c8da010adf7a0d7b32b0cefe62164c2c5f969c95b4ab1830693a
+27 targets, metadata, license, source locations and contact input OK
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+Local static audit complete
+3.2G	.lake/packages
+200M	.lake/mathlib-cache
+	Command being timed: "/home/kou/work/lean9/lean9-run bulk bash scripts/cache.sh"
+	User time (seconds): 35.28
+	System time (seconds): 10.74
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:45.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1003640
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 466
+	Minor (reclaiming a frame) page faults: 2461377
+	Voluntary context switches: 230676
+	Involuntary context switches: 255
+	Swaps: 0
+	File system inputs: 2008
+	File system outputs: 7062368
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

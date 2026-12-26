@@ -1,0 +1,579 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Uniform Spectral Gaps and Quantized Hall Response in Unprojected Fractional Chern Insulators",
+    "description": "We construct and rigorously analyze two explicit, unprojected two-orbital lattice models on periodic L by H tori with ordinary commuting lattice translations (before flux twisting), zero applied magnetic field, and fixed finite hopping range independent of system size. The first model describes spinless fermions at filling 1/3 (LH = 3N) on the full 2^(2LH)-dimensional occupation basis with an explicit two-by-two Bloch hopping symbol h(k) = (6 - (cos k_x + cos k_y)/2)(I - P(k)) truncated in Fourier space to taxicab radius |n_x| + |n_y| <= R before periodization, a single repulsive on-site inter-orbital interaction sum_x n_{x,0} n_{x,1}, and a chemical-potential term -mu (N_op - N). For small positive chemical potentials 0 < mu <= mu_0, any bounded aspect ratio max(L, H) <= kappa min(L, H), and all sufficiently large tori, a fixed finite hopping range R >= R_0 suffices for a volume-uniform spectral gap above the lowest three levels at every real boundary twist t = (t_x, t_y), stable across a volume-independent open ball of charge-conserving finite-range perturbations of radius r >= 0 and local cell norm at most epsilon. The same eigenvalue cluster and gap estimates hold simultaneously in full Fock space and in the canonical N-particle sector (E_3 - E_1 <= 2 exp(-b m) and E_4 - E_3 >= mu d - exp(-b m) >= (127/128) mu d with m = min(L, H)). The smooth periodic rank-3 spectral projector Q(t) lies entirely inside charge N, obeys exponential local indistinguishability ||Q O Q - (1/3) Tr(Q O) Q|| <= exp(-b m) ||O|| for all CAR observables supported on disks of radius rho m, and carries many-body Chern number 1. The equal-weight antisymmetric Hall conductance in units of e^2/h, obtained as the zero-switching-rate limit at fixed box and twist, averages over the twist torus to exactly 1/3 in every sufficiently large box. For physical charge-threaded local perturbations (which realize the full zero-twist perturbation ball without loss of radius or strength), both the scalar deviation |equalHall(t) - 1/3| and the compressed curvature deviation ||(2 pi / i) Q [d_x Q, d_y Q] Q - (1/3) Q|| are at most exp(-a m) uniformly in t. For every positive switching rate s > 0, the time-integrated response operator Sigma_s on the occupied space lifts exactly from the fixed-charge sector and its normalized trace equals the full antisymmetric spectral sum rateHall(s). The equal-weight response satisfies |rateHall(s) - equalHall| <= C s^2 for all s > 0, while arbitrary coherent superpositions in the triplet obey ||Sigma_s - (1/3) Q|| <= C (s^2 + exp(-a m)/s^2) for 0 < s <= 1; an explicit sequence of unperturbed square tori L = H = 3(j+1) with fixed R and exponentially decreasing switching rate s = exp(-a' L) achieves operator error at most s. A parallel theorem treats two-orbital hard-core bosons at filling 1/2 (LH = 2N) with per-orbital occupation {0, 1}, two-by-two Gaussian Gram hopping symbol (3 - (cos k_x + cos k_y)/2)(I - P_B(k)), and hopping alone (no additional density interaction at W = 0). It proves the same fixed-range uniform gap above a rank-2 doublet, exponential splitting and local indistinguishability with factor 1/2, Chern number 1, exact finite-box twist average 1/2, exponential pointwise curvature flatness, fixed-charge response lift, finite-rate coherent bound ||Sigma_s - (1/2) Q|| <= C (s^2 + exp(-a m)/s^2), and simultaneous square-torus limit on L = H = 2(j+1). All 27 comparison targets in Challenge.lean are proved from first principles in Lean 4.36.0 over Mathlib v4.36.0 using only Lean's three standard axioms and have been verified on Linux with both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      "Kou Misaki"
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Uniform Spectral Gaps and Quantized Hall Response in Unprojected Fractional Chern Insulators",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained formal proof establishing volume-uniform spectral gaps, local perturbation stability, exponential ground-state splitting and local indistinguishability, many-body Chern number 1, exact finite-box twist-averaged Hall conductance, exponential pointwise curvature flatness, and finite-switching-rate coherent Hall response for two unprojected, zero-field, fixed-finite-range two-orbital lattice models: spinless fermions at filling 1/3 with on-site inter-orbital repulsion and hard-core bosons at filling 1/2 with hopping alone. All analytic frame estimates, holomorphic zero-mode constructions, exact integer 3- and 4-body contact positivity certificates (checked by Lean kernel reduction from inputs/witness.json and inputs/boson_witness.json), finite-density sampling comparisons, dissipative cooling and hole-rank replacement estimates, quasi-adiabatic spectral flow, seam-threaded pointwise curvature control, and finite-rate switching bounds are proved directly in Lean 4.36.0. The complete mathematical roadmap is documented in docs/Proof.md."
+    },
+    {
+      "title": "Anomalous Quantum Hall Effect: An Incompressible Quantum Fluid with Fractionally Charged Excitations",
+      "authors": [
+        "R. B. Laughlin"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.50.1395",
+      "location": "Physical Review Letters 50, 1395–1398 (1983)",
+      "note": "Foundational wave-function theory of the incompressible fractional quantum Hall state at filling 1/3. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Fractional Quantization of the Hall Effect: A Hierarchy of Incompressible Quantum Fluid States",
+      "authors": [
+        "F. D. M. Haldane"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.51.605",
+      "location": "Physical Review Letters 51, 605–608 (1983)",
+      "note": "Pseudopotential parent-Hamiltonian picture for fractional quantum Hall states. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Quantized Hall conductance as a topological invariant",
+      "authors": [
+        "Qian Niu",
+        "D. J. Thouless",
+        "Yong-Shi Wu"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.31.3372",
+      "location": "Physical Review B 31, 3372–3377 (1985)",
+      "note": "Foundational many-body twist-angle Chern-number formulation of fractional Hall conductance. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Model for a Quantum Hall Effect without Landau Levels: Condensed-Matter Realization of the 'Parity Anomaly'",
+      "authors": [
+        "F. D. M. Haldane"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.61.2015",
+      "location": "Physical Review Letters 61, 2015–2018 (1988)",
+      "note": "Foundational lattice Chern insulator without a net external magnetic field. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Exact Parent Hamiltonian for the Quantum Hall States in a Lattice",
+      "authors": [
+        "Eliot Kapit",
+        "Erich Mueller"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.105.215303",
+      "location": "Physical Review Letters 105, 215303 (2010)",
+      "note": "Background on lattice parent Hamiltonians with exact fractional quantum Hall ground states in a net magnetic flux. Here the models have zero external magnetic field, ordinary commuting translations, no band projection, and fixed finite hopping range; no result from this paper is assumed."
+    },
+    {
+      "title": "Fractional Quantum Hall States at Zero Magnetic Field",
+      "authors": [
+        "Titus Neupert",
+        "Luiz Santos",
+        "Claudio Chamon",
+        "Christopher Mudry"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.106.236804",
+      "location": "Physical Review Letters 106, 236804 (2011)",
+      "note": "Foundational lattice fractional Chern insulator proposal at zero magnetic field. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Fractional Chern Insulator",
+      "authors": [
+        "N. Regnault",
+        "B. Andrei Bernevig"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevX.1.021014",
+      "location": "Physical Review X 1, 021014 (2011)",
+      "note": "Background on fractional Chern insulators, topological degeneracy, and entanglement/spectral diagnostics. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Stability of Frustration-Free Hamiltonians",
+      "authors": [
+        "Spyridon Michalakis",
+        "Justyna P. Zwolak"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/s00220-013-1762-6",
+      "location": "Communications in Mathematical Physics 322, 277–302 (2013)",
+      "note": "Background on spectral-gap stability under local perturbations via local topological order and quasi-adiabatic continuation. Here the unprojected models are not locally frustration-free in the lattice basis; all gap-stability, relative-form, and spectral-flow bounds are proved directly from scratch in Lean."
+    },
+    {
+      "title": "Quantization of Hall Conductance for Interacting Electrons on a Torus",
+      "authors": [
+        "Matthew B. Hastings",
+        "Spyridon Michalakis"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/s00220-014-2167-x",
+      "location": "Communications in Mathematical Physics 334, 433–471 (2015)",
+      "note": "Background on many-body Hall conductance quantization and exponential curvature flatness on the twist torus. All curvature, local-threading, and switching-rate bounds are proved directly in Lean."
+    },
+    {
+      "title": "Quantization of Conductance in Gapped Interacting Systems",
+      "authors": [
+        "Sven Bachmann",
+        "Alex Bols",
+        "Wojciech De Roeck",
+        "Martin Fraas"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/s00023-018-0651-0",
+      "location": "Annales Henri Poincaré 19, 695–708 (2018)",
+      "note": "Background on many-body Hall conductance quantization and adiabatic/Kubo response in gapped interacting lattice systems. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Exact Landau Level Description of Geometry and Interaction in a Flatband",
+      "authors": [
+        "Jie Wang",
+        "Jennifer Cano",
+        "Andrew J. Millis",
+        "Zhao Liu",
+        "Bo Yang"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevLett.127.246403",
+      "location": "Physical Review Letters 127, 246403 (2021)",
+      "note": "Background on holomorphic ideal Chern band geometry and exact zero-mode subspaces. Here the unprojected upper band, finite-range truncation, uniform spectral gap, stability, and response are proved rigorously without band projection."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/cubic-bose-hubbard-bec-lean/tree/7a1e0cbc6633c42036516b65c4211b0ca1f0aad2",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 Lean 4.36.0 repository sharing the same Lean/Mathlib pins and informing the standalone verification workflow and local Lake interface diagnostic (scripts/Interface.lean). All physical models, certificates, and proofs in FCI/ are independent."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.str-el",
+      "cond-mat.mes-hall"
+    ],
+    "msc2020": [
+      "81V70",
+      "82B10"
+    ]
+  },
+  "status": {
+    "scope": "All 27 comparison targets listed in comparator.json (across Solution.lean and FCI/) and their complete 1,519-module proof dependency closure are proved, with no proof module importing Challenge.lean. The two flagship results are FCI.Box.coherent_hall (fermions at 1/3) and FCI.Bose.Spin.Response.coherent_hall (hard-core bosons at 1/2), accompanied by square_samples (simultaneous size and switching-rate limit), charge_response (time-integrated fixed-charge equivalence), local_threading, pointwise_hall, exponential_hall, fixed_hall, fixed_gap, parent_indistinguishable, uniform_sampling, uniform_parent_hall, logarithmic_hall, and finite-box and contact-certificate foundations. Only the 27 deliberate statement sorry placeholders in Challenge.lean are excluded from the proof sorry counts.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "FCI.Cert.contact_certificate",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.finite_spectrum",
+        "file": "FCI/Spectrum.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.exact_spectrum",
+        "file": "FCI/Spectrum.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.parent_chern",
+        "file": "FCI/Chern.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.parent_hall",
+        "file": "FCI/DC.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.local_tail",
+        "file": "FCI/Endpoint.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.finite_range",
+        "file": "FCI/FiniteRange.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.truncated_hall",
+        "file": "FCI/Endpoint.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.finite_hall",
+        "file": "FCI/BandDC.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.uniform_sampling",
+        "file": "FCI/Uniform.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.uniform_parent_hall",
+        "file": "FCI/Uniform.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.logarithmic_hall",
+        "file": "FCI/Uniform.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.parent_indistinguishable",
+        "file": "FCI/ParentBlind.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.fixed_gap",
+        "file": "FCI/Unprojected.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.fixed_hall",
+        "file": "FCI/FixedHall.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.exponential_hall",
+        "file": "FCI/ExponentialHall.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.local_threading",
+        "file": "FCI/PointwiseHall.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.pointwise_hall",
+        "file": "FCI/PointwiseHall.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.charge_response",
+        "file": "FCI/ChargeResponse.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.coherent_hall",
+        "file": "FCI/CoherentHall.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Box.square_samples",
+        "file": "FCI/SquareSamples.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Bose.parent_hall",
+        "file": "FCI/Bose/Hall.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Bose.uniform_parent_hall",
+        "file": "FCI/Bose/UniformHall.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Bose.Spin.Response.local_threading",
+        "file": "FCI/Bose/Spin/Pointwise.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Bose.Spin.Response.charge_response",
+        "file": "FCI/Bose/Spin/PairTrace.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Bose.Spin.Response.coherent_hall",
+        "file": "FCI/Bose/Spin/Coherent.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "FCI.Bose.Spin.Response.square_samples",
+        "file": "FCI/Bose/Spin/Square.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0 on Linux. The agent implemented the independent specification, formal proofs, integer certificate generators, verification scripts, and documentation under the author's research direction.",
+        "prompting_notes": "The formalization prioritized unprojected two-orbital models at zero external magnetic field with ordinary commuting translations and fixed finite hopping range, separating finite-box parent results, finite-density sampling inequalities, local perturbation stability, exponential precision, pointwise curvature flatness, and finite-switching-rate coherent Hall response."
+      },
+      {
+        "method": "other",
+        "tool_setup": "Python scripts (scripts/generate.py, scripts/four.py, scripts/bose.py) prepare untrusted finite integer Gram witnesses from inputs/witness.json and inputs/boson_witness.json. Lean independently verifies all integer inequalities by kernel reduction (decide +kernel) and proves the analytic transfer to physical operators without importing any floating-point or Python verdict."
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "All thermodynamic constants (mu_0, d, rho, b, a, R_0, epsilon, C, m_0) are existential rather than optimal phase-boundary estimates. Both models are stated on finite periodic tori Fin L x Fin H with NeZero L, NeZero H, and exact filling LH = 3N (fermions, with LH > 36 in finite-box statements) or LH = 2N (hard-core bosons, with N >= 3 in finite-box statements); at the filling-constrained infinite-volume thresholds, fixed-range theorems additionally require a bounded aspect ratio max(L, H) <= kappa min(L, H) with kappa >= 1. In FCI.Box.parent_indistinguishable, the parameter K is quantified over all real numbers (vacuously satisfied when K < 1 since max(L, H) >= min(L, H) > 0). In FCI.Box.finite_spectrum, FCI.Box.finite_range, and FCI.Box.logarithmic_hall, the perturbation bound Small B epsilon is a global quadratic-form norm bound over the entire Fock space, whereas fixed_gap, fixed_hall, exponential_hall, pointwise_hall, and coherent_hall (and their hard-core boson counterparts) use a genuine volume-independent local norm bound ||Y_x|| <= epsilon per cell x on balls ||Z(z)|| <= r in the auxiliary triangular-lattice metric Z(n) = sqrt(2 pi / sqrt 3)(n_x + e^{i pi / 3} n_y) modulo (L, H). Note that LocalChange and BallPerturbation require the total sum W = sum_x Y_x to be self-adjoint and charge-conserving (without requiring each individual summand Y_x to be self-adjoint or neutral), whereas TwistedChange and ThreadedChange require each local term Y_x to be self-adjoint and charge-conserving and couple it to twists t = (t_x, t_y) via the physical seam unitary seamUnit x t; local_threading proves that at t = 0 these coincide with the full LocalChange / BallPerturbation ball without loss of radius or strength (making no uniqueness claim for the twisted extension). The quantifier order differs deliberately between exponential_hall (where m_0 and R_0 are fixed before r and W, and the theorem holds along the entire interpolation s in [0, 1] from the untruncated parent for any smooth periodic LocalChange) and pointwise_hall / coherent_hall (where the fixed finite hopping range R >= R_0 is chosen before the box-size threshold m_0 and prefactor C, and physical charge threading controls twist derivatives at the endpoint s = 1). The fermion CAR signs in Fock.ann and Fock.create depend on the canonical ordering Fintype.equivFin (Orb (Cell L H)), which is unitarily equivalent to any ordering of the 2LH orbitals. In FCI.Fock.deficit N psi, natural-number subtraction N - |s| automatically implements the positive part (N - |s|)_+ (zero for |s| >= N). In FCI.Frame.F and FCI.Bose.normalizer, the tsum definitions are proved unconditionally summable with explicit positive lower bounds (F > 967/1000 and normalizer > 919/1000 everywhere on R^2) before inversion. In FCI.Berry.switchedHall and FCI.Switch.response, Hall conductance is expressed in units of e^2/h with orientation dt_x ^ dt_y, current A_d = -partial_d H, and exponential switching from negative time with rate eta > 0; charge_response assumes OccupiedTriple / OccupiedPair (which implies smoothness and charge conservation of K and spectral projection onto the lowest 3 or 2 states) and 0 < eta. The quadratic switching-rate bound |rateHall(s) - equalHall| <= C s^2 holds uniformly for all s > 0 in the equal-weight trace (where internal triplet/doublet transitions cancel by antisymmetry), whereas for arbitrary coherent states in the occupied subspace the operator bound ||Sigma_s - nu Q|| <= C (s^2 + exp(-a m)/s^2) holds for 0 < s <= 1 and explicitly retains the inverse-square rate factor resolving finite-volume ground-state splitting; no claim is made that an individual split eigenline carries fractional Chern number or fractional zero-rate Hall conductance at finite volume. In the hard-core boson model, the two orbitals per cell obey separate hard-core constraints n_{x,alpha} in {0, 1} with commuting raising/lowering operators on distinct orbitals and zero additional density interaction at W = 0. All results are zero-temperature spectral and linear-response theorems; no finite-temperature, disorder, edge-mode, or infinite-volume GNS-state claim is made."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified on a Linux x86_64 host (16 vCPU / 32 GiB cgroup v2 scope) via scripts/verify.sh (clean build of Challenge and Solution plus all 1,518 FCI/ modules, certificate regeneration checks, Axiom audit, 198-declaration model check, 20,732-declaration solution inventory, and dual-kernel Lake Comparator replay with both con-ron --jobs=2 --verified and Lean's default kernel) and scripts/render.sh (isolated Verso HTML rendering verifying all 27 qualified target anchors), plus PalomarSubmission static contract validation. These checks constitute a local self-assessment rather than independent peer review. See docs/Verification.md for full logs and measurements."
+  },
+  "alignment": {
+    "targets": [
+      "FCI.Cert.contact_certificate",
+      "FCI.Box.finite_spectrum",
+      "FCI.Box.exact_spectrum",
+      "FCI.Box.parent_chern",
+      "FCI.Box.parent_hall",
+      "FCI.Box.local_tail",
+      "FCI.Box.finite_range",
+      "FCI.Box.truncated_hall",
+      "FCI.Box.finite_hall",
+      "FCI.Box.uniform_sampling",
+      "FCI.Box.uniform_parent_hall",
+      "FCI.Box.logarithmic_hall",
+      "FCI.Box.parent_indistinguishable",
+      "FCI.Box.fixed_gap",
+      "FCI.Box.fixed_hall",
+      "FCI.Box.exponential_hall",
+      "FCI.Box.local_threading",
+      "FCI.Box.pointwise_hall",
+      "FCI.Box.charge_response",
+      "FCI.Box.coherent_hall",
+      "FCI.Box.square_samples",
+      "FCI.Bose.parent_hall",
+      "FCI.Bose.uniform_parent_hall",
+      "FCI.Bose.Spin.Response.local_threading",
+      "FCI.Bose.Spin.Response.charge_response",
+      "FCI.Bose.Spin.Response.coherent_hall",
+      "FCI.Bose.Spin.Response.square_samples"
+    ]
+  }
+}
