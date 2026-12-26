@@ -98,7 +98,7 @@ targets depend exclusively on Lean's three standard axioms (`propext`,
 | `comparator.json` SHA-256 | `46c5bb5dd3a0fd9f6144fe65065ae6c91040b275d8b19a7185b0649cfde3bbc5` |
 | `proof inputs` SHA-256 | `128c3486d606c8da010adf7a0d7b32b0cefe62164c2c5f969c95b4ab1830693a` (all 1,522 `.lean` files + 9 build/witness inputs) |
 | `Lean SHA256` (1,522 `.lean` files) | `829f9a6e6dd6921a61307168a9c5d7f5be47093aabb5b62b12936af891645bc4` |
-| `Inputs SHA256` (1,544 manifest inputs) | `473b32672a2c9a37f6656bd3ac748c33d3c83a4f0c6f6e78546dce102f1eca95` |
+| `Inputs SHA256` (1,544 manifest inputs) | `6b5dbc78a5313b52c1e264889addefaee098b146eb9ecffdc5b34347032029c4` |
 
 ## Reproducing the checks
 

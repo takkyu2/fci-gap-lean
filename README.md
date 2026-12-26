@@ -1,32 +1,33 @@
 # Uniform Spectral Gaps and Quantized Hall Response in Unprojected Fractional Chern Insulators
 
 This standalone Lean 4.36.0 / Mathlib v4.36.0 formalization proves—without
-band projection, without an external magnetic field, with ordinary commuting
-lattice translations (before flux twisting), and with a **fixed finite hopping
-range** independent of system size—that two explicit two-orbital lattice models
-host stable, uniformly gapped fractional Chern insulator phases with quantized
-many-body Hall response:
+band projection, at zero net magnetic field, with ordinary commuting lattice
+translations, and with a **fixed finite hopping range** independent of system
+size—that two explicit two-orbital tight-binding lattice models host stable,
+uniformly gapped fractional Chern insulator phases with quantized many-body
+Hall response:
 
 1. **Spinless fermions at $\nu = 1/3$ filling ($L H = 3 N$).** Acting on the
    full $2^{2 L H}$-dimensional occupation basis with two orbitals per cell,
-   fixed finite-range hopping, and a single repulsive on-site inter-orbital
-   density interaction $\sum_x n_{x, 0} n_{x, 1}$, the model exhibits a
-   volume-uniform spectral gap above a threefold ground-state cluster,
-   stability across a volume-independent open ball of finite-range
-   charge-conserving perturbations, exponential splitting and local
-   indistinguishability, many-body Chern number $1$, exact finite-box
+   a finite dispersive upper band, fixed finite-range hopping, and a single
+   repulsive on-site inter-orbital density interaction $\sum_x n_{x, 0} n_{x, 1}$,
+   the model exhibits a volume-uniform spectral gap above a threefold
+   ground-state cluster, stability across a volume-independent open ball of
+   finite-range charge-conserving perturbations, exponential splitting and
+   local indistinguishability, many-body Chern number $1$, exact finite-box
    twist-averaged Hall conductance $1/3$, exponential pointwise curvature
    flatness, and coherent finite-switching-rate operator error
    $C(s^2 + e^{-a m}/s^2)$.
 2. **Hard-core bosons at $\nu = 1/2$ filling ($L H = 2 N$).** Acting on the
    full two-orbital hard-core spin space ($n_{x, \alpha} \in \lbrace 0, 1 \rbrace$)
-   with fixed finite-range hopping **alone** (no additional density interaction
-   at zero perturbation), the model exhibits the parallel uniform spectral gap
-   above a twofold ground-state doublet, local perturbation stability,
-   exponential splitting and local indistinguishability, many-body Chern number
-   $1$, exact finite-box twist-averaged Hall conductance $1/2$, exponential
-   pointwise curvature flatness, and coherent finite-switching-rate operator
-   error $C(s^2 + e^{-a m}/s^2)$.
+   with a finite dispersive upper band and fixed finite-range hopping **alone**
+   (no additional density interaction at zero perturbation), the model exhibits
+   the parallel uniform spectral gap above a twofold ground-state doublet,
+   local perturbation stability, exponential splitting and local
+   indistinguishability, many-body Chern number $1$, exact finite-box
+   twist-averaged Hall conductance $1/2$, exponential pointwise curvature
+   flatness, and coherent finite-switching-rate operator error
+   $C(s^2 + e^{-a m}/s^2)$.
 
 [Independent specification](Challenge.lean) · [Proofs](Solution.lean) ·
 [Proof guide](docs/Proof.md) · [Verification](docs/Verification.md) ·
